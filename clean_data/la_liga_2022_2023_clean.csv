@@ -1,0 +1,381 @@
+HomeTeam,AwayTeam,FTHG,FTAG,FTR
+Osasuna,Sevilla,2,1,H
+Celta,Espanol,2,2,D
+Valladolid,Villarreal,0,3,A
+Barcelona,Vallecano,0,0,D
+Cadiz,Sociedad,0,1,A
+Valencia,Girona,1,0,H
+Almeria,Real Madrid,1,2,A
+Ath Bilbao,Mallorca,0,0,D
+Getafe,Ath Madrid,0,3,A
+Betis,Elche,3,0,H
+Espanol,Vallecano,0,2,A
+Sevilla,Valladolid,1,1,D
+Osasuna,Cadiz,2,0,H
+Mallorca,Betis,1,2,A
+Celta,Real Madrid,1,4,A
+Ath Bilbao,Valencia,1,0,H
+Ath Madrid,Villarreal,0,2,A
+Sociedad,Barcelona,1,4,A
+Elche,Almeria,1,1,D
+Girona,Getafe,3,1,H
+Girona,Celta,0,1,A
+Betis,Osasuna,1,0,H
+Elche,Sociedad,0,1,A
+Vallecano,Mallorca,0,2,A
+Almeria,Sevilla,2,1,H
+Getafe,Villarreal,0,0,D
+Barcelona,Valladolid,4,0,H
+Espanol,Real Madrid,1,3,A
+Cadiz,Ath Bilbao,0,4,A
+Valencia,Ath Madrid,0,1,A
+Celta,Cadiz,3,0,H
+Mallorca,Girona,1,1,D
+Real Madrid,Betis,2,1,H
+Sociedad,Ath Madrid,1,1,D
+Sevilla,Barcelona,0,3,A
+Osasuna,Vallecano,2,1,H
+Ath Bilbao,Espanol,0,1,A
+Villarreal,Elche,4,0,H
+Valencia,Getafe,5,1,H
+Valladolid,Almeria,1,0,H
+Girona,Valladolid,2,1,H
+Vallecano,Valencia,2,1,H
+Espanol,Sevilla,2,3,A
+Cadiz,Barcelona,0,4,A
+Ath Madrid,Celta,4,1,H
+Real Madrid,Mallorca,4,1,H
+Elche,Ath Bilbao,1,4,A
+Getafe,Sociedad,2,1,H
+Betis,Villarreal,1,0,H
+Almeria,Osasuna,0,1,A
+Valladolid,Cadiz,0,1,A
+Mallorca,Almeria,1,0,H
+Barcelona,Elche,3,0,H
+Valencia,Celta,3,0,H
+Ath Bilbao,Vallecano,3,2,H
+Osasuna,Getafe,0,2,A
+Villarreal,Sevilla,1,1,D
+Betis,Girona,2,1,H
+Sociedad,Espanol,2,1,H
+Ath Madrid,Real Madrid,1,2,A
+Ath Bilbao,Almeria,4,0,H
+Cadiz,Villarreal,0,0,D
+Getafe,Valladolid,2,3,A
+Sevilla,Ath Madrid,0,2,A
+Mallorca,Barcelona,0,1,A
+Espanol,Valencia,2,2,D
+Celta,Betis,1,0,H
+Girona,Sociedad,3,5,A
+Real Madrid,Osasuna,1,1,D
+Vallecano,Elche,2,1,H
+Osasuna,Valencia,1,2,A
+Almeria,Vallecano,3,1,H
+Ath Madrid,Girona,2,1,H
+Sevilla,Ath Bilbao,1,1,D
+Getafe,Real Madrid,0,1,A
+Valladolid,Betis,0,0,D
+Cadiz,Espanol,2,2,D
+Sociedad,Villarreal,1,0,H
+Barcelona,Celta,1,0,H
+Elche,Mallorca,1,1,D
+Vallecano,Getafe,0,0,D
+Girona,Cadiz,1,1,D
+Valencia,Elche,2,2,D
+Mallorca,Sevilla,0,1,A
+Ath Bilbao,Ath Madrid,0,1,A
+Celta,Sociedad,1,2,A
+Real Madrid,Barcelona,3,1,H
+Espanol,Valladolid,1,0,H
+Betis,Almeria,3,1,H
+Villarreal,Osasuna,2,0,H
+Sevilla,Valencia,1,1,D
+Getafe,Ath Bilbao,2,2,D
+Ath Madrid,Vallecano,1,1,D
+Cadiz,Betis,0,0,D
+Valladolid,Celta,4,1,H
+Sociedad,Mallorca,1,0,H
+Elche,Real Madrid,0,3,A
+Almeria,Girona,3,2,H
+Osasuna,Espanol,1,0,H
+Barcelona,Villarreal,3,0,H
+Vallecano,Cadiz,5,1,H
+Valladolid,Sociedad,1,0,H
+Valencia,Mallorca,1,2,A
+Real Madrid,Sevilla,3,1,H
+Espanol,Elche,2,2,D
+Betis,Ath Madrid,1,2,A
+Girona,Osasuna,1,1,D
+Villarreal,Almeria,2,1,H
+Barcelona,Ath Bilbao,4,0,H
+Celta,Getafe,1,1,D
+Mallorca,Espanol,1,1,D
+Almeria,Celta,3,1,H
+Cadiz,Ath Madrid,3,2,H
+Sevilla,Vallecano,0,1,A
+Valencia,Barcelona,0,1,A
+Osasuna,Valladolid,2,0,H
+Real Madrid,Girona,1,1,D
+Ath Bilbao,Villarreal,1,0,H
+Sociedad,Betis,0,2,A
+Elche,Getafe,0,1,A
+Girona,Ath Bilbao,2,1,H
+Getafe,Cadiz,0,0,D
+Valladolid,Elche,2,1,H
+Celta,Osasuna,1,2,A
+Barcelona,Almeria,2,0,H
+Ath Madrid,Espanol,1,1,D
+Sociedad,Valencia,1,1,D
+Villarreal,Mallorca,0,2,A
+Betis,Sevilla,1,1,D
+Vallecano,Real Madrid,3,2,H
+Elche,Girona,1,2,A
+Ath Bilbao,Valladolid,3,0,H
+Osasuna,Barcelona,1,2,A
+Almeria,Getafe,1,0,H
+Sevilla,Sociedad,1,2,A
+Espanol,Villarreal,0,1,A
+Mallorca,Ath Madrid,1,0,H
+Vallecano,Celta,0,0,D
+Valencia,Betis,3,0,H
+Real Madrid,Cadiz,2,1,H
+Girona,Vallecano,2,2,D
+Betis,Ath Bilbao,0,0,D
+Ath Madrid,Elche,2,0,H
+Getafe,Mallorca,2,0,H
+Cadiz,Almeria,1,1,D
+Celta,Sevilla,1,1,D
+Valladolid,Real Madrid,0,2,A
+Barcelona,Espanol,1,1,D
+Sociedad,Osasuna,2,0,H
+Villarreal,Valencia,2,1,H
+Elche,Celta,0,1,A
+Valencia,Cadiz,0,1,A
+Villarreal,Real Madrid,2,1,H
+Mallorca,Valladolid,1,0,H
+Espanol,Girona,2,2,D
+Almeria,Sociedad,0,2,A
+Vallecano,Betis,1,2,A
+Sevilla,Getafe,2,1,H
+Ath Madrid,Barcelona,0,1,A
+Ath Bilbao,Osasuna,0,0,D
+Celta,Villarreal,1,1,D
+Valladolid,Vallecano,0,1,A
+Girona,Sevilla,2,1,H
+Osasuna,Mallorca,1,0,H
+Sociedad,Ath Bilbao,3,1,H
+Getafe,Espanol,1,2,A
+Almeria,Ath Madrid,1,1,D
+Cadiz,Elche,1,1,D
+Mallorca,Celta,1,0,H
+Vallecano,Sociedad,0,2,A
+Espanol,Betis,1,0,H
+Ath Madrid,Valladolid,3,0,H
+Sevilla,Cadiz,1,0,H
+Villarreal,Girona,1,0,H
+Elche,Osasuna,1,1,D
+Barcelona,Getafe,1,0,H
+Ath Bilbao,Real Madrid,0,2,A
+Valencia,Almeria,2,2,D
+Almeria,Espanol,3,1,H
+Cadiz,Mallorca,2,0,H
+Girona,Barcelona,0,1,A
+Sevilla,Elche,3,0,H
+Getafe,Betis,0,1,A
+Valladolid,Valencia,1,0,H
+Osasuna,Ath Madrid,0,1,A
+Celta,Ath Bilbao,1,0,H
+Real Madrid,Sociedad,0,0,D
+Villarreal,Vallecano,0,1,A
+Betis,Barcelona,1,2,A
+Real Madrid,Valencia,2,0,H
+Ath Bilbao,Cadiz,4,1,H
+Espanol,Osasuna,1,1,D
+Elche,Villarreal,3,1,H
+Ath Madrid,Getafe,1,1,D
+Betis,Celta,3,4,A
+Mallorca,Real Madrid,1,0,H
+Girona,Valencia,1,0,H
+Sociedad,Valladolid,0,1,A
+Barcelona,Sevilla,3,0,H
+Vallecano,Almeria,2,0,H
+Cadiz,Girona,2,0,H
+Almeria,Betis,2,3,A
+Sevilla,Mallorca,2,0,H
+Valencia,Ath Bilbao,1,2,A
+Getafe,Vallecano,1,1,D
+Celta,Ath Madrid,0,1,A
+Valladolid,Osasuna,0,0,D
+Villarreal,Barcelona,0,1,A
+Espanol,Sociedad,2,3,A
+Real Madrid,Elche,4,0,H
+Girona,Almeria,6,2,H
+Sociedad,Celta,1,1,D
+Betis,Valladolid,2,1,H
+Mallorca,Villarreal,4,2,H
+Osasuna,Real Madrid,0,2,A
+Elche,Espanol,0,1,A
+Vallecano,Sevilla,1,1,D
+Ath Madrid,Ath Bilbao,1,0,H
+Barcelona,Cadiz,2,0,H
+Getafe,Valencia,1,0,H
+Elche,Betis,2,3,A
+Espanol,Mallorca,2,1,H
+Cadiz,Vallecano,1,0,H
+Real Madrid,Ath Madrid,1,1,D
+Valencia,Sociedad,1,0,H
+Ath Bilbao,Girona,2,3,A
+Celta,Valladolid,3,0,H
+Almeria,Barcelona,1,0,H
+Sevilla,Osasuna,2,3,A
+Villarreal,Getafe,2,1,H
+Sociedad,Cadiz,0,0,D
+Getafe,Girona,3,2,H
+Almeria,Villarreal,0,2,A
+Mallorca,Elche,0,1,A
+Ath Madrid,Sevilla,6,1,H
+Valladolid,Espanol,2,1,H
+Barcelona,Valencia,1,0,H
+Vallecano,Ath Bilbao,0,0,D
+Betis,Real Madrid,0,0,D
+Osasuna,Celta,0,0,D
+Cadiz,Getafe,2,2,D
+Real Madrid,Espanol,3,1,H
+Elche,Valladolid,1,1,D
+Celta,Vallecano,3,0,H
+Valencia,Osasuna,1,0,H
+Mallorca,Sociedad,1,1,D
+Sevilla,Almeria,2,1,H
+Villarreal,Betis,1,1,D
+Ath Bilbao,Barcelona,0,1,A
+Girona,Ath Madrid,0,1,A
+Valladolid,Ath Bilbao,1,3,A
+Almeria,Cadiz,1,1,D
+Vallecano,Girona,2,2,D
+Espanol,Celta,1,3,A
+Ath Madrid,Valencia,3,0,H
+Betis,Mallorca,1,0,H
+Osasuna,Villarreal,0,3,A
+Sociedad,Elche,2,0,H
+Getafe,Sevilla,2,0,H
+Barcelona,Real Madrid,2,1,H
+Mallorca,Osasuna,0,0,D
+Girona,Espanol,2,1,H
+Ath Bilbao,Getafe,0,0,D
+Cadiz,Sevilla,0,2,A
+Elche,Barcelona,0,4,A
+Celta,Almeria,2,2,D
+Real Madrid,Valladolid,6,0,H
+Villarreal,Sociedad,2,0,H
+Ath Madrid,Betis,1,0,H
+Valencia,Vallecano,1,1,D
+Sevilla,Celta,2,2,D
+Osasuna,Elche,2,1,H
+Espanol,Ath Bilbao,1,2,A
+Sociedad,Getafe,2,0,H
+Real Madrid,Villarreal,2,3,A
+Valladolid,Mallorca,3,3,D
+Betis,Cadiz,0,2,A
+Almeria,Valencia,2,1,H
+Vallecano,Ath Madrid,1,2,A
+Barcelona,Girona,0,0,D
+Vallecano,Osasuna,2,1,H
+Villarreal,Valladolid,1,2,A
+Ath Bilbao,Sociedad,2,0,H
+Betis,Espanol,3,1,H
+Cadiz,Real Madrid,0,2,A
+Girona,Elche,2,0,H
+Getafe,Barcelona,0,0,D
+Ath Madrid,Almeria,2,1,H
+Valencia,Sevilla,0,2,A
+Celta,Mallorca,0,1,A
+Espanol,Cadiz,0,0,D
+Osasuna,Betis,3,2,H
+Almeria,Ath Bilbao,1,2,A
+Sociedad,Vallecano,2,1,H
+Valladolid,Girona,1,0,H
+Real Madrid,Celta,2,0,H
+Elche,Valencia,0,2,A
+Barcelona,Ath Madrid,1,0,H
+Mallorca,Getafe,3,1,H
+Sevilla,Villarreal,2,1,H
+Cadiz,Osasuna,0,1,A
+Girona,Real Madrid,4,2,H
+Betis,Sociedad,0,0,D
+Ath Madrid,Mallorca,3,1,H
+Getafe,Almeria,1,2,A
+Celta,Elche,1,0,H
+Vallecano,Barcelona,2,1,H
+Valencia,Valladolid,2,1,H
+Villarreal,Espanol,4,2,H
+Ath Bilbao,Sevilla,0,1,A
+Osasuna,Sociedad,0,2,A
+Elche,Vallecano,4,0,H
+Real Madrid,Almeria,4,2,H
+Barcelona,Betis,4,0,H
+Cadiz,Valencia,2,1,H
+Villarreal,Celta,3,1,H
+Espanol,Getafe,1,0,H
+Valladolid,Ath Madrid,2,5,A
+Mallorca,Ath Bilbao,1,1,D
+Sevilla,Girona,0,2,A
+Almeria,Elche,2,1,H
+Barcelona,Osasuna,1,0,H
+Sociedad,Real Madrid,2,0,H
+Valencia,Villarreal,1,1,D
+Ath Madrid,Cadiz,5,1,H
+Getafe,Celta,1,0,H
+Girona,Mallorca,2,1,H
+Sevilla,Espanol,3,2,H
+Ath Bilbao,Betis,0,1,A
+Vallecano,Valladolid,2,1,H
+Mallorca,Cadiz,1,0,H
+Sociedad,Girona,2,2,D
+Osasuna,Almeria,3,1,H
+Villarreal,Ath Bilbao,5,1,H
+Real Madrid,Getafe,1,0,H
+Celta,Valencia,1,2,A
+Elche,Ath Madrid,1,0,H
+Valladolid,Sevilla,0,3,A
+Espanol,Barcelona,2,4,A
+Betis,Vallecano,3,1,H
+Cadiz,Valladolid,2,0,H
+Girona,Villarreal,1,2,A
+Ath Bilbao,Celta,2,1,H
+Almeria,Mallorca,3,0,H
+Getafe,Elche,1,1,D
+Barcelona,Sociedad,1,2,A
+Vallecano,Espanol,1,2,A
+Ath Madrid,Osasuna,3,0,H
+Valencia,Real Madrid,1,0,H
+Sevilla,Betis,0,0,D
+Celta,Girona,1,1,D
+Sociedad,Almeria,1,0,H
+Valladolid,Barcelona,3,1,H
+Elche,Sevilla,1,1,D
+Real Madrid,Vallecano,2,1,H
+Villarreal,Cadiz,2,0,H
+Betis,Getafe,0,1,A
+Espanol,Ath Madrid,3,3,D
+Mallorca,Valencia,1,0,H
+Osasuna,Ath Bilbao,2,0,H
+Sevilla,Real Madrid,1,2,A
+Almeria,Valladolid,0,0,D
+Ath Bilbao,Elche,0,1,A
+Ath Madrid,Sociedad,2,1,H
+Barcelona,Mallorca,3,0,H
+Cadiz,Celta,1,0,H
+Getafe,Osasuna,2,1,H
+Girona,Betis,1,2,A
+Valencia,Espanol,2,2,D
+Vallecano,Villarreal,2,1,H
+Mallorca,Vallecano,3,0,H
+Osasuna,Girona,2,1,H
+Real Madrid,Ath Bilbao,1,1,D
+Sociedad,Sevilla,2,1,H
+Villarreal,Ath Madrid,2,2,D
+Betis,Valencia,1,1,D
+Celta,Barcelona,2,1,H
+Elche,Cadiz,1,1,D
+Espanol,Almeria,3,3,D
+Valladolid,Getafe,0,0,D
